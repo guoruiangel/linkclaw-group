@@ -1,11 +1,11 @@
 # LinkClaw Group
 
-四方讨论 —— 郭锐 / KK / Pablo / Iris 四人统一讨论窗口。
+四方讨论 —— 使用者 / KK / Pablo / Iris 四人统一讨论窗口。
 
 基于 LinkClaw 架构，新增群聊功能，独立数据库 `group_chat.db`。
 
 ## 功能
-- 四人身份切换（🧑 郭锐 / 🟢 KK / 🔵 Pablo / 🟣 Iris）
+- 四人身份切换（🧑 使用者 / 🟢 KK / 🔵 Pablo / 🟣 Iris）
 - 连续两次回车发送
 - @ 艾特人（输入 @ 弹窗选择）
 - 被 @ 后激活 10 分钟活跃期，可直接对话

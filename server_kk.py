@@ -279,7 +279,7 @@ def index():
 
 @app.route('/group')
 def group_chat():
-    """四方讨论页面：郭锐/KK/Pablo/Iris 统一讨论窗口"""
+    """四方讨论页面：你/KK/Pablo/Iris 统一讨论窗口"""
     return render_template('group_chat.html')
 
 # ===== API =====
@@ -378,7 +378,7 @@ def api_group_send():
         mentioned.append('pablo')
     if '@🟣 Iris' in content or '@Iris' in content:
         mentioned.append('iris')
-    if '@🧑 郭锐' in content or '@郭锐' in content or '@gr' in content:
+    if '@🧑 你' in content or '@你' in content or '@gr' in content:
         mentioned.append('gr')
 
     now = time.time()

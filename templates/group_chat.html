@@ -323,7 +323,7 @@ body {
 <div class="header">
   <a href="/">‹ KK</a>
   <h1>💬 四方讨论</h1>
-  <span style="font-size:12px;opacity:0.7;">郭锐 · KK · Pablo · Iris</span>
+  <span style="font-size:12px;opacity:0.7;">你 · KK · Pablo · Iris</span>
 </div>
 
 <div class="main">
@@ -341,7 +341,7 @@ body {
     <div class="input-area">
       <div class="input-row">
         <div class="identity-selector" id="identitySelector">
-          <button class="id-btn active gr" data-id="gr" onclick="selectIdentity('gr')">🧑 郭锐</button>
+          <button class="id-btn active gr" data-id="gr" onclick="selectIdentity('gr')">🧑 你</button>
           <button class="id-btn kk" data-id="kk" onclick="selectIdentity('kk')">🟢 KK</button>
           <button class="id-btn pablo" data-id="pablo" onclick="selectIdentity('pablo')">🔵 Pablo</button>
           <button class="id-btn iris" data-id="iris" onclick="selectIdentity('iris')">🟣 Iris</button>
@@ -367,7 +367,7 @@ let currentIdentity = 'gr';
 
 // ── 身份映射 ──
 const IDENTITY_LABELS = {
-  'gr': { label: '🧑 郭锐', css: 'gr', role: 'human', roleLabel: '人' },
+  'gr': { label: '🧑 你', css: 'gr', role: 'human', roleLabel: '人' },
   'kk': { label: '🟢 KK', css: 'kk', role: 'agent', roleLabel: 'AI' },
   'pablo': { label: '🔵 Pablo', css: 'pablo', role: 'bot', roleLabel: 'Bot' },
   'iris': { label: '🟣 Iris', css: 'iris', role: 'bot', roleLabel: 'Bot' }
@@ -546,7 +546,7 @@ const MENTION_ITEMS = [
   { id: 'kk', label: '🟢 KK', css: 'kk' },
   { id: 'pablo', label: '🔵 Pablo', css: 'pablo' },
   { id: 'iris', label: '🟣 Iris', css: 'iris' },
-  { id: 'gr', label: '🧑 郭锐', css: 'gr' }
+  { id: 'gr', label: '🧑 你', css: 'gr' }
 ];
 let mentionActive = false;
 let mentionFilter = '';
