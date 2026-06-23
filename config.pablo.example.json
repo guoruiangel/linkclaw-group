@@ -1,0 +1,27 @@
+{
+  "//": "LinkClaw v2 配置 — Pablo 端 (192.168.1.11)",
+  "role": "pablo",
+  "port": 5003,
+  "peer_url": "http://192.168.1.83:3000",
+  "secret_token": "kk-chat-v2-secret",
+  "group_db_is_separate": false,
+  "sync_to_dashboard": true,
+  "dashboard_url": "http://localhost:5000/api/conversations",
+  "call_agent": {
+    "enabled": true,
+    "agent_name": "main",
+    "model": "deepseek/deepseek-v4-flash",
+    "timeout": 120
+  },
+  "feishu_notify": {
+    "enabled": false
+  },
+  "proxy_routes": {
+    "kk_proxy": {
+      "enabled": false
+    },
+    "wiki_proxy": {
+      "enabled": false
+    }
+  }
+}

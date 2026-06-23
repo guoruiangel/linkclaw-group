@@ -480,6 +480,7 @@ function renderMessages(dateStr) {
 
 // ── SSE 新增消息 ──
 function addNewMessage(m) {
+  if (allMessages.some(function(ex){ return ex.id === m.id; })) return;
   allMessages.push(m);
   const d = new Date(m.created_at * 1000);
   const key = d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -622,7 +623,7 @@ function onEnter(e) {
     const content = input.value.trim();
     if (!content) return;
 
-    if (enterPending['main']) {
+    if (enterPending['main'] && !_sending) {
       delete enterPending['main'];
       input.style.borderColor = '';
       input.style.borderWidth = '';
@@ -637,7 +638,11 @@ function onEnter(e) {
   }
 }
 
+let _sending = false;
+
 async function sendMsg() {
+  if (_sending) return;
+  _sending = true;
   const input = document.getElementById('inputMsg');
   const btn = document.getElementById('sendBtn');
   const content = input.value.trim();
@@ -663,6 +668,7 @@ async function sendMsg() {
   }
   btn.disabled = false;
   btn.textContent = '发送';
+  _sending = false;
   input.focus();
 }
 
